@@ -1,0 +1,9 @@
+h1 404 not found
+h2 Categories
+each item in categories
+  p
+    a(href=`/category/${item.url}`) #{item.title}
+h2 Goods
+each item in goods
+  p
+    a(href=`/category/${item.category}/${item.url}`) #{item.title}
